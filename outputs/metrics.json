@@ -1,0 +1,53 @@
+{
+  "mode": "synthetic",
+  "synthetic": true,
+  "ccd_threshold": 0.26479062562102096,
+  "metrics": {
+    "CCD": {
+      "precision": 0.6478555304740407,
+      "recall": 0.9930795847750865,
+      "f1": 0.7841530054644809,
+      "iou": 0.6449438202247191,
+      "kappa": 0.7455165210972029,
+      "accuracy": 0.9314236111111112,
+      "tp": 287,
+      "fp": 156,
+      "fn": 2,
+      "tn": 1859,
+      "auc": 0.9668318064344407
+    },
+    "PlainGRU": {
+      "precision": 0.996551724137931,
+      "recall": 1.0,
+      "f1": 0.998272884283247,
+      "iou": 0.996551724137931,
+      "kappa": 0.9980246845839663,
+      "accuracy": 0.9995659722222222,
+      "tp": 289,
+      "fp": 1,
+      "fn": 0,
+      "tn": 2014,
+      "auc": 1.0
+    },
+    "EnhancedGRU": {
+      "precision": 1.0,
+      "recall": 0.9965397923875432,
+      "f1": 0.9982668977469671,
+      "iou": 0.9965397923875432,
+      "kappa": 0.9980188211986131,
+      "accuracy": 0.9995659722222222,
+      "tp": 288,
+      "fp": 0,
+      "fn": 1,
+      "tn": 2015,
+      "auc": 1.0
+    }
+  },
+  "figures": [
+    "C:\\Users\\Shlok\\Downloads\\Dam structure defect research paper\\periyar_ccd_rnn\\outputs\\fig_maps.png",
+    "C:\\Users\\Shlok\\Downloads\\Dam structure defect research paper\\periyar_ccd_rnn\\outputs\\fig_zhist.png",
+    "C:\\Users\\Shlok\\Downloads\\Dam structure defect research paper\\periyar_ccd_rnn\\outputs\\fig_roc.png",
+    "C:\\Users\\Shlok\\Downloads\\Dam structure defect research paper\\periyar_ccd_rnn\\outputs\\fig_metrics.png",
+    "C:\\Users\\Shlok\\Downloads\\Dam structure defect research paper\\periyar_ccd_rnn\\outputs\\fig_pixel.png"
+  ]
+}

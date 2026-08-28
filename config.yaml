@@ -1,0 +1,47 @@
+# Configuration for the Periyar 2018 coherence-time-series damage-proxy pipeline.
+# Real-data values (dates/AOI) are CONFIRMED on ASF Vertex before the real run (see RUNBOOK.md).
+
+seed: 42
+
+aoi:                     # lower Periyar / Ernakulam urban floodplain (approx.)
+  name: "Lower Periyar - Ernakulam"
+  lat_min: 10.00
+  lat_max: 10.22
+  lon_min: 76.28
+  lon_max: 76.52
+
+sar:
+  mission: "Sentinel-1"
+  track: 63              # descending relative orbit over Kerala (confirm on Vertex)
+  pass: "DESCENDING"
+  polarization: "VV"
+  # Candidate acquisition dates (CONFIRM on Vertex before ordering HyP3 jobs):
+  candidate_dates: ["2018-07-21", "2018-08-02", "2018-08-14", "2018-08-26", "2018-09-07"]
+  ccd_pre_pair:  ["2018-07-21", "2018-08-02"]
+  ccd_co_pair:   ["2018-08-14", "2018-08-26"]
+
+synthetic:               # ONLY for code testing / demonstration (never a real result)
+  T: 40                  # number of coherence epochs (consecutive 12-day pairs)
+  H: 48
+  W: 48
+  w_in: 8                # input window length fed to the GRU
+  n_rain_events: 4       # transient global coherence dips in the pre-event period
+
+model:
+  hidden: 64
+  layers: 2
+  logvar_clamp: [-8.0, 8.0]
+
+train:
+  lr: 0.0008
+  epochs: 20
+  batch_size: 512
+  val_frac: 0.2
+
+detect:
+  z_min: 2.0             # floor for the adaptive (Otsu) anomaly threshold
+  otsu: true
+
+ccd:
+  threshold_method: "otsu"   # or "fixed"
+  fixed_threshold: 0.22
