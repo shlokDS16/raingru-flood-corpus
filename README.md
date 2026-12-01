@@ -1,15 +1,12 @@
 # RainGRU flood corpus
 
-Code, configurations, and derived products for the paper:
+Code, configurations, and derived products for a study of when and where InSAR coherence time-series flood
+damage-proxy mapping works, on five Indian disasters (Kerala 2018, Kerala 2019, Sikkim 2023, Hyderabad 2020,
+Assam 2020) under one Sentinel-1 pipeline, with a rain-conditioned forecaster (RainGRU).
 
-> **When and where does InSAR coherence time-series flood damage mapping work?
-> Precipitation-conditioned deep learning and cross-event evidence from five Indian
-> disasters, from monsoon floods to a dam collapse.**
-
-The study evaluates coherence time-series damage proxies on five Indian disasters
-(Kerala 2018, Kerala 2019, Sikkim 2023 GLOF, Hyderabad 2020, Assam 2020) under one fixed
-Sentinel-1 pipeline, introduces a rain-conditioned forecaster (RainGRU), and quantifies
-an applicability envelope over baseline coherence, acquisition timing, and archive depth.
+Version 1.1.0 adds the experiments of the revised study. Start with `README_v1.1.md`, which maps each
+experiment to its scripts and results and states what has changed. The sections below describe the pipeline
+as first released.
 
 ## Repository layout
 
@@ -26,7 +23,7 @@ src/            pipeline code
   pipeline.py     entry point: --mode real | transfer | synthetic | rainsynth | ablation
 notebooks/      data-acquisition walkthroughs (ASF HyP3 ordering, cropping, CHIRPS export,
                 GEE reference scripts) for every event
-tests/          three runnable suites (66 checks): core, upgrade, rain
+tests/          runnable suites: core, upgrade, rain, and the contract tests of version 1.1.0
 data/           per-event rain series (CSV). Coherence and reference rasters are archived
                 on Zenodo (see below) and regenerable with the notebooks.
 outputs_*/      metrics.json / transfer.json behind every table and figure of the paper
@@ -59,7 +56,7 @@ python src/pipeline.py --mode transfer \
 ```
 
 Coherence stacks and reference rasters for all five events (about 120 MB) are in the
-Zenodo deposit; place them under `data/` as named in Appendix A of the paper. They can
+Zenodo deposit; place them under `data/` as shown in `README_v1.1.md`. They can
 also be regenerated from scratch with the notebooks: Sentinel-1 scenes are free from the
 Alaska Satellite Facility, coherence is produced by ASF HyP3 (projects periyar2018,
 periyar2019, sikkim2023, hyderabad2020, assam2020; INSAR_GAMMA, 20x4 looks), rain comes
@@ -74,8 +71,8 @@ from CHIRPS via Google Earth Engine, and the reference scripts are included verb
 
 ## Archive
 
-- Code: this repository (release v1.0.0, DOI via Zenodo)
-- Data deposit (rasters + reference maps + outputs): ZENODO_DOI_PLACEHOLDER
+- Code and data: Zenodo, https://doi.org/10.5281/zenodo.22142548 (resolves to the latest version)
+- Code repository: https://github.com/shlokDS16/raingru-flood-corpus
 
 ## Citation
 

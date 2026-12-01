@@ -1,0 +1,145 @@
+{
+ "note": "Static baseline against the cross-event plain GRU ensembles of D17 (2026-12-01, CPU; added at revision stage,\nNOT preregistered).  Same method as baseline_seedmeans.py part (b): the five base seeds (10 to 50) of every case, from\nthe saved transfer arrays (z, ref and the recipient's base_mean in one file), and the 16 x 16 pixel block bootstrap\n(1,000 draws, rng 2026) of static minus the seed-mean-z AUC.\nUsage (repository root): python revision_analyses/baseline_gru_cross.py . <out json>\n",
+ "cross": {
+  "K18->K19": {
+   "auc_mean": 0.4978657314191306,
+   "auc_min": 0.49284725277713837,
+   "auc_max": 0.5028391134331228,
+   "static_auc": 0.8150083700235149,
+   "static_auc_range": [
+    0.8150083700235148,
+    0.8150083700235148
+   ],
+   "static_minus_mean": 0.3171426386043843,
+   "static_minus_seed_min": 0.31216925659039196,
+   "boot_static_minus_seedmean_z": 0.3171423472197536,
+   "boot_ci95": [
+    0.2803566469610542,
+    0.3495200907150482
+   ]
+  },
+  "K19->K18": {
+   "auc_mean": 0.6304501853536092,
+   "auc_min": 0.6292020331338175,
+   "auc_max": 0.6313693720269238,
+   "static_auc": 0.8378423101121522,
+   "static_auc_range": [
+    0.8378423101121522,
+    0.8378423101121522
+   ],
+   "static_minus_mean": 0.20739212475854296,
+   "static_minus_seed_min": 0.20647293808522837,
+   "boot_static_minus_seedmean_z": 0.20737959491442237,
+   "boot_ci95": [
+    0.16810324505284013,
+    0.2410546756875746
+   ]
+  },
+  "K18->Sikkim": {
+   "auc_mean": 0.6312182203636469,
+   "auc_min": 0.6281680913404556,
+   "auc_max": 0.6323869622063863,
+   "static_auc": 0.20785417357190958,
+   "static_auc_range": [
+    0.2078541735719096,
+    0.2078541735719096
+   ],
+   "static_minus_mean": -0.42336404679173734,
+   "static_minus_seed_min": -0.42453278863447674,
+   "boot_static_minus_seedmean_z": -0.4232943238412502,
+   "boot_ci95": [
+    -0.5094367509833856,
+    -0.32594577658332907
+   ]
+  },
+  "Sikkim->K18": {
+   "auc_mean": 0.665645360304161,
+   "auc_min": 0.6608244915646886,
+   "auc_max": 0.6690957613228528,
+   "static_auc": 0.8378423101121522,
+   "static_auc_range": [
+    0.8378423101121522,
+    0.8378423101121522
+   ],
+   "static_minus_mean": 0.17219694980799116,
+   "static_minus_seed_min": 0.1687465487892994,
+   "boot_static_minus_seedmean_z": 0.17203781694283826,
+   "boot_ci95": [
+    0.13699917466550784,
+    0.20359808338047297
+   ]
+  },
+  "K18->Hyd": {
+   "auc_mean": 0.55209647746203,
+   "auc_min": 0.5474775635895673,
+   "auc_max": 0.5552305016396667,
+   "static_auc": 0.74053505428951,
+   "static_auc_range": [
+    0.74053505428951,
+    0.74053505428951
+   ],
+   "static_minus_mean": 0.18843857682748,
+   "static_minus_seed_min": 0.18530455264984336,
+   "boot_static_minus_seedmean_z": 0.18828384113715135,
+   "boot_ci95": [
+    0.05443951236512552,
+    0.31946945769722374
+   ]
+  },
+  "Hyd->K18": {
+   "auc_mean": 0.6808660562680622,
+   "auc_min": 0.6787757120495505,
+   "auc_max": 0.6834594969037431,
+   "static_auc": 0.8378423101121522,
+   "static_auc_range": [
+    0.8378423101121522,
+    0.8378423101121522
+   ],
+   "static_minus_mean": 0.15697625384408997,
+   "static_minus_seed_min": 0.15438281320840908,
+   "boot_static_minus_seedmean_z": 0.15692007994269108,
+   "boot_ci95": [
+    0.12561292418359882,
+    0.18683538242368794
+   ]
+  },
+  "Assam->K18": {
+   "auc_mean": 0.6700026210731499,
+   "auc_min": 0.6654056570809737,
+   "auc_max": 0.6788328209900328,
+   "static_auc": 0.8378423101121522,
+   "static_auc_range": [
+    0.8378423101121522,
+    0.8378423101121522
+   ],
+   "static_minus_mean": 0.16783968903900226,
+   "static_minus_seed_min": 0.15900948912211932,
+   "boot_static_minus_seedmean_z": 0.16770722961886408,
+   "boot_ci95": [
+    0.13383251372456823,
+    0.198905875006048
+   ]
+  },
+  "K18->Assam": {
+   "auc_mean": 0.6756236663138669,
+   "auc_min": 0.6713759419357326,
+   "auc_max": 0.6774642142985585,
+   "static_auc": 0.4923998633240777,
+   "static_auc_range": [
+    0.4923998633240777,
+    0.4923998633240777
+   ],
+   "static_minus_mean": -0.18322380298978924,
+   "static_minus_seed_min": -0.18506435097448082,
+   "boot_static_minus_seedmean_z": -0.18348126232494455,
+   "boot_ci95": [
+    -0.2095771908338778,
+    -0.15552432726221474
+   ]
+  }
+ },
+ "sikkim_pre_coh": {
+  "ref_mean": 0.5135391874069214,
+  "rest_mean": 0.327309691741545
+ }
+}

@@ -1,0 +1,31 @@
+{
+  "seed_list": [
+    101
+  ],
+  "config_seed": 42,
+  "note": "training seed varies; window-cap subsample seed fixed at config_seed",
+  "ccd": {
+    "auc": 0.6898443926212857,
+    "pr_auc": 0.006879323559120895
+  },
+  "models": {
+    "PlainGRU": {
+      "101": {
+        "auc": 0.6641645375816037,
+        "pr_auc": 0.020260237895334474
+      }
+    },
+    "EnhancedGRU": {
+      "101": {
+        "auc": 0.6597830341106533,
+        "pr_auc": 0.018391144000307922
+      }
+    },
+    "RainGRU": {
+      "101": {
+        "auc": 0.6577156078069475,
+        "pr_auc": 0.010989542012549185
+      }
+    }
+  }
+}

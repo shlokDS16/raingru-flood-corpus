@@ -1,0 +1,170 @@
+{
+ "rule": "A2: valid if valid_frac >= 0.5; flagged if frac/valid_frac >= 0.5; usable if valid covers >= 20% of the AOI and >= 20% of the study reference positives",
+ "events": {
+  "k18": {
+   "valid_share_aoi": 0.05025597269624573,
+   "valid_share_ref_pos": 0.06362114326716097,
+   "usable": false
+  },
+  "k19": {
+   "valid_share_aoi": 0.07209897610921502,
+   "valid_share_ref_pos": 0.07424242424242425,
+   "usable": false
+  },
+  "sikkim": {
+   "valid_share_aoi": 0.8900634520040237,
+   "valid_share_ref_pos": 0.9917864476386037,
+   "usable": true,
+   "aoi": {
+    "n_valid": 347738,
+    "overlap": {
+     "n_ref": 1449,
+     "n_indep": 29518,
+     "tp": 311,
+     "iou": 0.010144832985386222,
+     "f1": 0.020085897891303647,
+     "share_ref_in_indep": 0.21463077984817117,
+     "share_indep_in_ref": 0.010535944169659191
+    },
+    "vs_indep": {
+     "n_pixels": 347738,
+     "n_pos": 29518,
+     "n_blocks": 1557,
+     "auc": {
+      "BiGRU-A": {
+       "auc": 0.5151533515038333,
+       "ci95": [
+        0.5024004451208913,
+        0.5287552604371807
+       ],
+       "boot_sd": 0.006813871246021026,
+       "excludes_0.5": true,
+       "p_vs_0.5": 0.038
+      },
+      "RainGRU": {
+       "auc": 0.5683085210236088,
+       "ci95": [
+        0.5439245384265343,
+        0.590855668721321
+       ],
+       "boot_sd": 0.011784016777760383,
+       "excludes_0.5": true,
+       "p_vs_0.5": 0.0
+      },
+      "CCD": {
+       "auc": 0.5715871299764879,
+       "ci95": [
+        0.5479354440400634,
+        0.5938355171939097
+       ],
+       "boot_sd": 0.011808648820848006,
+       "excludes_0.5": true,
+       "p_vs_0.5": 0.0
+      }
+     },
+     "diff": {
+      "RainGRU-BiGRU-A": {
+       "diff": 0.0531551695197755,
+       "ci95": [
+        0.035683904775801016,
+        0.06981492455924804
+       ],
+       "p_block_bootstrap": 0.0,
+       "p_delong_pixelwise_ANTICONSERVATIVE": 0.0
+      },
+      "BiGRU-A-CCD": {
+       "diff": -0.05643377847265452,
+       "ci95": [
+        -0.07570907166626842,
+        -0.03720841820557345
+       ],
+       "p_block_bootstrap": 0.0,
+       "p_delong_pixelwise_ANTICONSERVATIVE": 2.293398188846993e-209
+      }
+     }
+    },
+    "pr_auc_vs_indep": {
+     "BiGRU-A": 0.09329931658074689,
+     "RainGRU": 0.14104928669921107,
+     "CCD": 0.1560602962101071
+    },
+    "prevalence_indep": 0.08488574731550766
+   },
+   "domain": {
+    "n_valid": 15106,
+    "overlap": {
+     "n_ref": 1449,
+     "n_indep": 1174,
+     "tp": 311,
+     "iou": 0.13451557093425606,
+     "f1": 0.2371330537552421,
+     "share_ref_in_indep": 0.21463077984817117,
+     "share_indep_in_ref": 0.26490630323679726
+    },
+    "vs_indep": {
+     "n_pixels": 15106,
+     "n_pos": 1174,
+     "n_blocks": 190,
+     "auc": {
+      "BiGRU-A": {
+       "auc": 0.5506109988598796,
+       "ci95": [
+        0.5032362041848465,
+        0.6029702691790072
+       ],
+       "boot_sd": 0.026109842635182942,
+       "excludes_0.5": true,
+       "p_vs_0.5": 0.066
+      },
+      "RainGRU": {
+       "auc": 0.5819457222498571,
+       "ci95": [
+        0.5083773491391409,
+        0.6578126331654012
+       ],
+       "boot_sd": 0.03731981465182908,
+       "excludes_0.5": true,
+       "p_vs_0.5": 0.03
+      },
+      "CCD": {
+       "auc": 0.5804877401601647,
+       "ci95": [
+        0.5122397556808849,
+        0.6553709247352799
+       ],
+       "boot_sd": 0.035951864298155715,
+       "excludes_0.5": true,
+       "p_vs_0.5": 0.034
+      }
+     },
+     "diff": {
+      "RainGRU-BiGRU-A": {
+       "diff": 0.03133472338997745,
+       "ci95": [
+        -0.011635185646403909,
+        0.0778298591332363
+       ],
+       "p_block_bootstrap": 0.188,
+       "p_delong_pixelwise_ANTICONSERVATIVE": 1.6006485327812228e-06
+      },
+      "BiGRU-A-CCD": {
+       "diff": -0.02987674130028506,
+       "ci95": [
+        -0.07984376303888484,
+        0.019533716612655825
+       ],
+       "p_block_bootstrap": 0.248,
+       "p_delong_pixelwise_ANTICONSERVATIVE": 0.0005004425589344816
+      }
+     }
+    },
+    "pr_auc_vs_indep": {
+     "BiGRU-A": 0.11823397601472159,
+     "RainGRU": 0.16127031856854196,
+     "CCD": 0.17154085793172152
+    },
+    "prevalence_indep": 0.07771746325963193
+   }
+  }
+ }
+}

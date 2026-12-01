@@ -44,10 +44,10 @@
     }
   },
   "figures": [
-    "C:\\Users\\Shlok\\Downloads\\Dam structure defect research paper\\periyar_ccd_rnn\\outputs\\fig_maps.png",
-    "C:\\Users\\Shlok\\Downloads\\Dam structure defect research paper\\periyar_ccd_rnn\\outputs\\fig_zhist.png",
-    "C:\\Users\\Shlok\\Downloads\\Dam structure defect research paper\\periyar_ccd_rnn\\outputs\\fig_roc.png",
-    "C:\\Users\\Shlok\\Downloads\\Dam structure defect research paper\\periyar_ccd_rnn\\outputs\\fig_metrics.png",
-    "C:\\Users\\Shlok\\Downloads\\Dam structure defect research paper\\periyar_ccd_rnn\\outputs\\fig_pixel.png"
+    "outputs/fig_maps.png",
+    "outputs/fig_zhist.png",
+    "outputs/fig_roc.png",
+    "outputs/fig_metrics.png",
+    "outputs/fig_pixel.png"
   ]
 }

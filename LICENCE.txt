@@ -1,0 +1,14 @@
+raingru-flood-corpus, version 1.1.0
+
+This archive is released under the Creative Commons Attribution 4.0 International licence (CC BY 4.0), the licence
+set on the Zenodo record (concept DOI https://doi.org/10.5281/zenodo.22142548).
+Licence text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+Data sources (the source datasets remain subject to the terms of their providers):
+- Sentinel-1: Copernicus Sentinel data via the Alaska Satellite Facility; coherence processed with ASF HyP3.
+  Contains modified Copernicus Sentinel data (2017 to 2023).
+- Sentinel-2 and the Sentinel-2 cloud probability layer via Google Earth Engine (independent layers).
+  Contains modified Copernicus Sentinel data (2018, 2019, 2023).
+- CHIRPS daily precipitation (Funk et al., 2015).
+- JRC Global Surface Water (Pekel et al., 2016).
+- SRTM terrain data (NASA and USGS).

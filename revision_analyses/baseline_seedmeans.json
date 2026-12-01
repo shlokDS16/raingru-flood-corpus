@@ -1,0 +1,503 @@
+{
+ "note": "Static baseline against the multi-seed forecasters (2026-12-01, CPU; added at revision stage, NOT preregistered).\nExtends baseline_lowcoh.py, whose forecaster values are seed 42 only.\n(a) Within events: AUC of minus the pre-event mean coherence (score fixed as low coherence first) against the AUC of each\n    of the ten E1 seeds (42, 100 to 108) of GRU, BiGRU-A and RainGRU, on the same pixels (finite z of that seed), from\n    outputs_r1/e1_*/arrays_seed*.npz; plus the 16 x 16 block bootstrap (1,000 draws, rng 2026) of\n    static minus the seed-mean-z AUC (the E1 chance-test convention).\n(b) Across events: the same comparison for the five E2 base seeds (10 to 50) of every cross-event case and arm, from the\n    saved transfer arrays (z, ref and the recipient's base_mean in one file), so pixels are identical by construction.\nUsage (repository root): python revision_analyses/baseline_seedmeans.py . <out json>\n",
+ "within": {
+  "k18": {
+   "n_seeds_files": 10,
+   "GRU": {
+    "n_seeds": 10,
+    "auc_mean": 0.6495995384068225,
+    "auc_min": 0.6431939518382621,
+    "auc_max": 0.6590669184643436,
+    "static_auc": 0.8378423101121522,
+    "static_minus_mean": 0.18824277170532966,
+    "static_minus_seed_min": 0.17877539164780853,
+    "static_minus_seed_max": 0.19464835827389004,
+    "boot_static_minus_seedmean_z": 0.18801614768174968,
+    "boot_ci95": [
+     0.1540053641172202,
+     0.21813298333746411
+    ]
+   },
+   "BiGRU-A": {
+    "n_seeds": 10,
+    "auc_mean": 0.6493973773232393,
+    "auc_min": 0.6421442075961491,
+    "auc_max": 0.6567785251181042,
+    "static_auc": 0.8378423101121522,
+    "static_minus_mean": 0.18844493278891283,
+    "static_minus_seed_min": 0.18106378499404796,
+    "static_minus_seed_max": 0.19569810251600306,
+    "boot_static_minus_seedmean_z": 0.18820728868092018,
+    "boot_ci95": [
+     0.1507115376643284,
+     0.2205778321440843
+    ]
+   },
+   "RainGRU": {
+    "n_seeds": 10,
+    "auc_mean": 0.6461438257947534,
+    "auc_min": 0.6034629183137441,
+    "auc_max": 0.6605657271078716,
+    "static_auc": 0.8378423101121522,
+    "static_minus_mean": 0.19169848431739878,
+    "static_minus_seed_min": 0.1772765830042805,
+    "static_minus_seed_max": 0.23437939179840805,
+    "boot_static_minus_seedmean_z": 0.18989092640930294,
+    "boot_ci95": [
+     0.15011123172603602,
+     0.2262481280818766
+    ]
+   }
+  },
+  "k19": {
+   "n_seeds_files": 10,
+   "GRU": {
+    "n_seeds": 10,
+    "auc_mean": 0.4642237020514449,
+    "auc_min": 0.4467199499886846,
+    "auc_max": 0.473870868772989,
+    "static_auc": 0.8150083700235149,
+    "static_minus_mean": 0.35078466797207,
+    "static_minus_seed_min": 0.3411375012505258,
+    "static_minus_seed_max": 0.3682884200348302,
+    "boot_static_minus_seedmean_z": 0.35093332925394854,
+    "boot_ci95": [
+     0.3110624067410827,
+     0.38257480917331116
+    ]
+   },
+   "BiGRU-A": {
+    "n_seeds": 10,
+    "auc_mean": 0.46359863831105697,
+    "auc_min": 0.4435768167588899,
+    "auc_max": 0.47730938710156795,
+    "static_auc": 0.8150083700235149,
+    "static_minus_mean": 0.35140973171245793,
+    "static_minus_seed_min": 0.33769898292194683,
+    "static_minus_seed_max": 0.3714315532646249,
+    "boot_static_minus_seedmean_z": 0.3515791492928581,
+    "boot_ci95": [
+     0.3099745571862119,
+     0.3859855765818296
+    ]
+   },
+   "RainGRU": {
+    "n_seeds": 10,
+    "auc_mean": 0.44864658310241107,
+    "auc_min": 0.4196574421577226,
+    "auc_max": 0.4696929328057329,
+    "static_auc": 0.8150083700235149,
+    "static_minus_mean": 0.3663617869211038,
+    "static_minus_seed_min": 0.3453154372177819,
+    "static_minus_seed_max": 0.3953509278657922,
+    "boot_static_minus_seedmean_z": 0.36768054191713606,
+    "boot_ci95": [
+     0.3251589320728646,
+     0.40800371557363324
+    ]
+   }
+  },
+  "sikkim": {
+   "n_seeds_files": 10,
+   "GRU": {
+    "n_seeds": 10,
+    "auc_mean": 0.6634174894768968,
+    "auc_min": 0.6595297334282734,
+    "auc_max": 0.6723314910934772,
+    "static_auc": 0.20785417357190958,
+    "static_minus_mean": -0.4555633159049872,
+    "static_minus_seed_min": -0.4644773175215676,
+    "static_minus_seed_max": -0.45167555985636376,
+    "boot_static_minus_seedmean_z": -0.45704055157478507,
+    "boot_ci95": [
+     -0.5469810683806402,
+     -0.33923221119898106
+    ]
+   },
+   "BiGRU-A": {
+    "n_seeds": 10,
+    "auc_mean": 0.6634439949355655,
+    "auc_min": 0.6591809533755676,
+    "auc_max": 0.6685863250800597,
+    "static_auc": 0.20785417357190958,
+    "static_minus_mean": -0.4555898213636559,
+    "static_minus_seed_min": -0.46073215150815006,
+    "static_minus_seed_max": -0.451326779803658,
+    "boot_static_minus_seedmean_z": -0.45784244076976555,
+    "boot_ci95": [
+     -0.5439363866175418,
+     -0.35007232816051165
+    ]
+   },
+   "RainGRU": {
+    "n_seeds": 10,
+    "auc_mean": 0.6901722948981859,
+    "auc_min": 0.6407425409114827,
+    "auc_max": 0.7252458387819996,
+    "static_auc": 0.20785417357190958,
+    "static_minus_mean": -0.4823181213262763,
+    "static_minus_seed_min": -0.51739166521009,
+    "static_minus_seed_max": -0.43288836733957314,
+    "boot_static_minus_seedmean_z": -0.49338387691553376,
+    "boot_ci95": [
+     -0.584001635477633,
+     -0.37989881154067207
+    ]
+   }
+  },
+  "hyd": {
+   "n_seeds_files": 10,
+   "GRU": {
+    "n_seeds": 10,
+    "auc_mean": 0.5263919153649936,
+    "auc_min": 0.5125750055983366,
+    "auc_max": 0.5349580366992495,
+    "static_auc": 0.74053505428951,
+    "static_minus_mean": 0.21414313892451642,
+    "static_minus_seed_min": 0.2055770175902606,
+    "static_minus_seed_max": 0.22796004869117348,
+    "boot_static_minus_seedmean_z": 0.21394616517533194,
+    "boot_ci95": [
+     0.07698397119552158,
+     0.3394224611688996
+    ]
+   },
+   "BiGRU-A": {
+    "n_seeds": 10,
+    "auc_mean": 0.5258717020504267,
+    "auc_min": 0.5117195972642795,
+    "auc_max": 0.5349522364995755,
+    "static_auc": 0.74053505428951,
+    "static_minus_mean": 0.2146633522390834,
+    "static_minus_seed_min": 0.2055828177899346,
+    "static_minus_seed_max": 0.22881545702523054,
+    "boot_static_minus_seedmean_z": 0.21400427034654423,
+    "boot_ci95": [
+     0.0748177206474708,
+     0.35522735845241654
+    ]
+   },
+   "RainGRU": {
+    "n_seeds": 10,
+    "auc_mean": 0.5257311452240807,
+    "auc_min": 0.49290694568752236,
+    "auc_max": 0.5488213707168239,
+    "static_auc": 0.74053505428951,
+    "static_minus_mean": 0.21480390906542934,
+    "static_minus_seed_min": 0.19171368357268614,
+    "static_minus_seed_max": 0.2476281086019877,
+    "boot_static_minus_seedmean_z": 0.21386375344423303,
+    "boot_ci95": [
+     0.0814465951500786,
+     0.3421841527463208
+    ]
+   }
+  },
+  "assam": {
+   "n_seeds_files": 10,
+   "GRU": {
+    "n_seeds": 10,
+    "auc_mean": 0.6581700485742453,
+    "auc_min": 0.6561403961038988,
+    "auc_max": 0.6599994445800444,
+    "static_auc": 0.4923998633240777,
+    "static_minus_mean": -0.16577018525016762,
+    "static_minus_seed_min": -0.16759958125596675,
+    "static_minus_seed_max": -0.16374053277982115,
+    "boot_static_minus_seedmean_z": -0.16642079791765219,
+    "boot_ci95": [
+     -0.19046534028006795,
+     -0.14157854509766976
+    ]
+   },
+   "BiGRU-A": {
+    "n_seeds": 10,
+    "auc_mean": 0.6554081614041476,
+    "auc_min": 0.6530000126207581,
+    "auc_max": 0.6565155088838724,
+    "static_auc": 0.4923998633240777,
+    "static_minus_mean": -0.1630082980800699,
+    "static_minus_seed_min": -0.16411564555979474,
+    "static_minus_seed_max": -0.16060014929668043,
+    "boot_static_minus_seedmean_z": -0.16396639219474807,
+    "boot_ci95": [
+     -0.18863505292284422,
+     -0.14018056132414308
+    ]
+   },
+   "RainGRU": {
+    "n_seeds": 10,
+    "auc_mean": 0.6641617562710432,
+    "auc_min": 0.6512218007628404,
+    "auc_max": 0.6700809855397478,
+    "static_auc": 0.4923998633240777,
+    "static_minus_mean": -0.17176189294696553,
+    "static_minus_seed_min": -0.17768112221567012,
+    "static_minus_seed_max": -0.15882193743876272,
+    "boot_static_minus_seedmean_z": -0.17380439031718187,
+    "boot_ci95": [
+     -0.19934418574017668,
+     -0.14501018844756988
+    ]
+   }
+  }
+ },
+ "cross": {
+  "K18->K19": {
+   "cond": {
+    "auc_mean": 0.6466748385486325,
+    "static_auc": 0.8150083700235149,
+    "static_auc_range": [
+     0.8150083700235148,
+     0.8150083700235148
+    ],
+    "static_minus_mean": 0.1683335314748824,
+    "static_minus_seed_min": 0.15146250316880794,
+    "boot_static_minus_seedmean_z": 0.16691024479222827,
+    "boot_ci95": [
+     0.13668563832125777,
+     0.19164983914598832
+    ]
+   },
+   "uncond": {
+    "auc_mean": 0.4972585781207052,
+    "static_auc": 0.8150083700235149,
+    "static_auc_range": [
+     0.8150083700235148,
+     0.8150083700235148
+    ],
+    "static_minus_mean": 0.3177497919028097,
+    "static_minus_seed_min": 0.3131014154494074,
+    "boot_static_minus_seedmean_z": 0.31775827605197143,
+    "boot_ci95": [
+     0.28123253998370545,
+     0.34936543244078055
+    ]
+   }
+  },
+  "K19->K18": {
+   "cond": {
+    "auc_mean": 0.6655993447399895,
+    "static_auc": 0.8378423101121522,
+    "static_auc_range": [
+     0.8378423101121522,
+     0.8378423101121522
+    ],
+    "static_minus_mean": 0.17224296537216266,
+    "static_minus_seed_min": 0.16594774879314744,
+    "boot_static_minus_seedmean_z": 0.17207482868405888,
+    "boot_ci95": [
+     0.13657768035815926,
+     0.20259039835212944
+    ]
+   },
+   "uncond": {
+    "auc_mean": 0.6305084958006238,
+    "static_auc": 0.8378423101121522,
+    "static_auc_range": [
+     0.8378423101121522,
+     0.8378423101121522
+    ],
+    "static_minus_mean": 0.2073338143115283,
+    "static_minus_seed_min": 0.20629741934099088,
+    "boot_static_minus_seedmean_z": 0.2073134399647597,
+    "boot_ci95": [
+     0.17151869105945197,
+     0.24007104885619993
+    ]
+   }
+  },
+  "K18->Sikkim": {
+   "cond": {
+    "auc_mean": 0.633825921807331,
+    "static_auc": 0.20785417357190958,
+    "static_auc_range": [
+     0.2078541735719096,
+     0.2078541735719096
+    ],
+    "static_minus_mean": -0.4259717482354214,
+    "static_minus_seed_min": -0.4293009505391556,
+    "boot_static_minus_seedmean_z": -0.42618301464179853,
+    "boot_ci95": [
+     -0.515578396294231,
+     -0.32281902579478644
+    ]
+   },
+   "uncond": {
+    "auc_mean": 0.6309181567624337,
+    "static_auc": 0.20785417357190958,
+    "static_auc_range": [
+     0.2078541735719096,
+     0.2078541735719096
+    ],
+    "static_minus_mean": -0.4230639831905241,
+    "static_minus_seed_min": -0.42531307273246344,
+    "boot_static_minus_seedmean_z": -0.42307566675428987,
+    "boot_ci95": [
+     -0.5102795361498965,
+     -0.3182439474344266
+    ]
+   }
+  },
+  "Sikkim->K18": {
+   "cond": {
+    "auc_mean": 0.6452637457560486,
+    "static_auc": 0.8378423101121522,
+    "static_auc_range": [
+     0.8378423101121522,
+     0.8378423101121522
+    ],
+    "static_minus_mean": 0.19257856435610354,
+    "static_minus_seed_min": 0.17668409076309577,
+    "boot_static_minus_seedmean_z": 0.1920417579376642,
+    "boot_ci95": [
+     0.1556355328541644,
+     0.2264696775115535
+    ]
+   },
+   "uncond": {
+    "auc_mean": 0.664852755281029,
+    "static_auc": 0.8378423101121522,
+    "static_auc_range": [
+     0.8378423101121522,
+     0.8378423101121522
+    ],
+    "static_minus_mean": 0.1729895548311231,
+    "static_minus_seed_min": 0.16906296419954558,
+    "boot_static_minus_seedmean_z": 0.17282024867666146,
+    "boot_ci95": [
+     0.1368760680750209,
+     0.20212924167291943
+    ]
+   }
+  },
+  "K18->Hyd": {
+   "cond": {
+    "auc_mean": 0.5783236588574656,
+    "static_auc": 0.74053505428951,
+    "static_auc_range": [
+     0.74053505428951,
+     0.74053505428951
+    ],
+    "static_minus_mean": 0.16221139543204444,
+    "static_minus_seed_min": 0.1389276767585057,
+    "boot_static_minus_seedmean_z": 0.16150883648981418,
+    "boot_ci95": [
+     0.02776067127047369,
+     0.291646554274153
+    ]
+   },
+   "uncond": {
+    "auc_mean": 0.5494176527753754,
+    "static_auc": 0.74053505428951,
+    "static_auc_range": [
+     0.74053505428951,
+     0.74053505428951
+    ],
+    "static_minus_mean": 0.1911174015141347,
+    "static_minus_seed_min": 0.18480084590506796,
+    "boot_static_minus_seedmean_z": 0.19080405705350933,
+    "boot_ci95": [
+     0.05468565319285364,
+     0.3315009409106522
+    ]
+   }
+  },
+  "Hyd->K18": {
+   "cond": {
+    "auc_mean": 0.6568404432887328,
+    "static_auc": 0.8378423101121522,
+    "static_auc_range": [
+     0.8378423101121522,
+     0.8378423101121522
+    ],
+    "static_minus_mean": 0.18100186682341934,
+    "static_minus_seed_min": 0.17347696010698477,
+    "boot_static_minus_seedmean_z": 0.18064310818696705,
+    "boot_ci95": [
+     0.14718795429449813,
+     0.21136618206251948
+    ]
+   },
+   "uncond": {
+    "auc_mean": 0.6826530847015458,
+    "static_auc": 0.8378423101121522,
+    "static_auc_range": [
+     0.8378423101121522,
+     0.8378423101121522
+    ],
+    "static_minus_mean": 0.1551892254106063,
+    "static_minus_seed_min": 0.15144665164546767,
+    "boot_static_minus_seedmean_z": 0.15511480035798175,
+    "boot_ci95": [
+     0.11975353788256204,
+     0.18504188056395202
+    ]
+   }
+  },
+  "Assam->K18": {
+   "cond": {
+    "auc_mean": 0.7139192013931046,
+    "static_auc": 0.8378423101121522,
+    "static_auc_range": [
+     0.8378423101121522,
+     0.8378423101121522
+    ],
+    "static_minus_mean": 0.12392310871904755,
+    "static_minus_seed_min": 0.11966005407222624,
+    "boot_static_minus_seedmean_z": 0.1231950678509296,
+    "boot_ci95": [
+     0.09509178048518382,
+     0.14899304572700495
+    ]
+   },
+   "uncond": {
+    "auc_mean": 0.6703961230064901,
+    "static_auc": 0.8378423101121522,
+    "static_auc_range": [
+     0.8378423101121522,
+     0.8378423101121522
+    ],
+    "static_minus_mean": 0.16744618710566206,
+    "static_minus_seed_min": 0.16130694583263328,
+    "boot_static_minus_seedmean_z": 0.1673319617486565,
+    "boot_ci95": [
+     0.13085995770157058,
+     0.19659291447821584
+    ]
+   }
+  },
+  "K18->Assam": {
+   "cond": {
+    "auc_mean": 0.6692410150718608,
+    "static_auc": 0.4923998633240777,
+    "static_auc_range": [
+     0.4923998633240777,
+     0.4923998633240777
+    ],
+    "static_minus_mean": -0.17684115174778314,
+    "static_minus_seed_min": -0.17908564381408876,
+    "boot_static_minus_seedmean_z": -0.1773944598940672,
+    "boot_ci95": [
+     -0.20604534741440905,
+     -0.14753390255037976
+    ]
+   },
+   "uncond": {
+    "auc_mean": 0.6744426033754765,
+    "static_auc": 0.4923998633240777,
+    "static_auc_range": [
+     0.4923998633240777,
+     0.4923998633240777
+    ],
+    "static_minus_mean": -0.18204274005139875,
+    "static_minus_seed_min": -0.18712020181634648,
+    "boot_static_minus_seedmean_z": -0.18247760202596708,
+    "boot_ci95": [
+     -0.20982239399914437,
+     -0.15164582383136857
+    ]
+   }
+  }
+ }
+}
